@@ -1,0 +1,10 @@
+langchain-core
+langchain-google-genai
+langgraph
+python-dotenv
+pydantic
+gTTS
+edge-tts
+
+# Opcional: worker de voz con LiveKit (livekit_agent.py)
+livekit-agents[silero,deepgram,openai,langchain]
